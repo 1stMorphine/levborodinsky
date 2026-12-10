@@ -1,0 +1,3 @@
+window.SUPABASE_URL='https://jbvnkrxwmijfhvbyxsxz.supabase.co';
+window.SUPABASE_ANON_KEY='eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Impidm5rcnh3bWlqZmh2Ynl4c3h6Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTIxNDc5NTUsImV4cCI6MjEwNzcyMzk1NX0.AIIC8zhQvOQ9eFt_9Drt9OKyCB9xmmj6Jf0iOVTmMIU';
+window.supabaseClient=window.supabase.createClient(window.SUPABASE_URL,window.SUPABASE_ANON_KEY);
